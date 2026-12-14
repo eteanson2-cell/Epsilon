@@ -63,7 +63,7 @@ public class MagnetClimbState implements GameState{
     private boolean isInitialize = false;
     private PauseMenu pauseMenu;
     private GameOverMenu gameOverMenu;
-    private AudioTrack bgm;
+    private final AudioTrack bgm;
     public MagnetClimbState(GameStateManager gsm){
         background = new Image(0, 0, "cbg1.jpg");
         rockSprite = new Image(xOffset, yOffset, "rock0.png");

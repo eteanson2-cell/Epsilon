@@ -110,22 +110,6 @@ public class CrusherChunk extends ObstacleChunk{
         addMovementLine(duration, leftLine, leftMovement, rightMovement);
         addMovementLine(duration, rightLine, rightMovement, leftMovement);
     }
-    /*public void addMoveLeftLine(int duration, Line leftLine, 
-            LaserMovement leftMovement, LaserMovement rightMovement){
-        lasers.addKey(leftLine);
-        lasers.addObject(leftMovement, leftLine);
-        lasers.addObject(duration, leftLine);
-        lasers.addObject(rightMovement, leftLine);
-        lasers.addObject(duration, leftLine);
-    }
-    public void addMoveRightLine(int duration, Line rightLine, 
-            LaserMovement leftMovement, LaserMovement rightMovement){
-        lasers.addKey(rightLine);
-        lasers.addObject(rightMovement, rightLine);
-        lasers.addObject(duration, rightLine);
-        lasers.addObject(leftMovement, rightLine);
-        lasers.addObject(duration, rightLine);
-    }*/
     public void addMovementLine(int duration, Line line, 
             LaserMovement firstMovement, LaserMovement secondMovement){
         if(line.getFirstX() != line.getSecondX() || line.getFirstY() != line.getSecondY()){
